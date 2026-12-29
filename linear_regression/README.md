@@ -1,4 +1,4 @@
-Linear Regression from Scratch
+## Linear Regression from Scratch
 
 Linear regression implemented in NumPy two ways, and verified against scikit-learn.
 
