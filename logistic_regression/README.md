@@ -14,7 +14,7 @@ Logistic regression implemented in NumPy, verified against scikit-learn, and use
 ## Results
 
 | Metric | Value |
-
+|---|---|
 | Baseline (always predict "no disease") | 54.1% |
 | Test accuracy | 85.2% |
 | 5-fold cross-validated accuracy | 83.7% ± 4.9% |
